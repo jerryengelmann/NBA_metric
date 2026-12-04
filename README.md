@@ -2,7 +2,7 @@
 
 Code for the article series by Jeremias Engelmann. The articles are on [roycewebb.com](https://roycewebb.com).
 
-- [Part 1](ADD-LINK-HERE): downloading the data, building lineup data from the play-by-play, running RAPM and testing it out of sample
+- Part 1: downloading the data, building lineup data from the play-by-play, running RAPM and testing it out of sample
 
 ## What you need
 
